@@ -1,0 +1,19 @@
+server:
+  port: ${SERVER_PORT:8081}
+
+spring:
+  application:
+    name: oracle-unifier-bp-connector
+
+unifier:
+  mode: ${UNIFIER_MODE:stub}
+  base-url: ${UNIFIER_BASE_URL:https://unifier.example.internal/ws/rest/service/v1}
+  company-short-name: ${UNIFIER_COMPANY:DEMO}
+  auth-token: ${UNIFIER_AUTH_TOKEN:}
+  max-retries: 3
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
